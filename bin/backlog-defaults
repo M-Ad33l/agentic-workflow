@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Apply the standard Backlog.md settings to the repo in the current directory.
+# Safe to re-run. Run after `backlog init`.
+set -euo pipefail
+
+root="$(git rev-parse --show-toplevel)"
+cfg=""
+for d in backlog .backlog; do
+  [ -f "$root/$d/config.yml" ] && cfg="$root/$d/config.yml" && break
+done
+[ -n "$cfg" ] || { echo "No Backlog.md config found under $root. Run backlog init first." >&2; exit 1; }
+
+cd "$root"
+# Board reads stay offline and fast: no git fetch of remote branches.
+backlog config set remoteOperations false >/dev/null
+
+# The six standard statuses, in order. A list the project already changed is kept.
+sed -i.bak 's|^statuses: \["To Do", "In Progress", "Done"\]$|statuses: ["To Do", "In Progress", "Testing", "Blocked", "CI/CD", "Done"]|' "$cfg" && rm -f "$cfg.bak"
+
+# Project-wide Definition of Done (backlog can't set lists from the CLI, so edit the file).
+if ! grep -q '^definition_of_done:' "$cfg"; then
+  cat >> "$cfg" <<'EOF'
+definition_of_done: ["Acceptance criteria verified with evidence (tests run, app or API exercised, or output checked)", "Implementation notes and final summary written in the task", "CLAUDE.md or docs updated if commands, setup or behaviour changed", "No secrets committed"]
+EOF
+fi
+echo "Backlog defaults applied: $cfg"

@@ -1,0 +1,6 @@
+# Copy to <repo>/.claude/protected-paths . One glob per line, relative to the repo root.
+# Agents are asked (interactive) or blocked (BRAIN_FACTORY=1) before editing matching files.
+# Use it for acceptance/holdout tests, golden files, generated code, vendored code.
+# A trailing slash protects a whole folder; * matches across folders.
+e2e/acceptance/
+*__snapshots__/*

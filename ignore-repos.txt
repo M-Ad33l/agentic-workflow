@@ -1,0 +1,2 @@
+# Repos the hooks should leave alone (no board, no "not set up" prompt).
+# One path per line; ~ is expanded. Typically third-party clones you don't develop.

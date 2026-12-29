@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Merge global/settings.base.json into ~/.claude/settings.json without losing anything.
+
+- objects merge key by key
+- permission lists are unioned
+- hook entries whose command points at ~/.claude/workflow/ are replaced by the base ones
+  (so re-running after an edit doesn't duplicate them); other hooks are kept
+- statusLine is set only if absent or already ours
+A timestamped backup is written before any change.
+"""
+import json
+import shutil
+import sys
+import time
+
+MARK = "/.claude/workflow/"
+
+
+def ours(entry):
+    return any(MARK in (h.get("command") or "") for h in entry.get("hooks", []))
+
+
+def merge(dst, src, path=()):
+    for key, val in src.items():
+        here = path + (key,)
+        if here == ("hooks",):
+            hooks = dst.setdefault("hooks", {})
+            for event, entries in val.items():
+                kept = [e for e in hooks.get(event, []) if not ours(e)]
+                hooks[event] = kept + entries
+        elif here == ("statusLine",):
+            cur = dst.get("statusLine")
+            if not cur or MARK in (cur.get("command") or ""):
+                dst["statusLine"] = val
+            else:
+                print("statusLine: keeping your existing one", file=sys.stderr)
+        elif isinstance(val, dict):
+            node = dst.setdefault(key, {})
+            if isinstance(node, dict):
+                merge(node, val, here)
+        elif isinstance(val, list):
+            cur = dst.setdefault(key, [])
+            for item in val:
+                if item not in cur:
+                    cur.append(item)
+        else:
+            dst.setdefault(key, val)
+
+
+def main(base_path, target_path):
+    base = json.load(open(base_path))
+    try:
+        target = json.load(open(target_path))
+    except FileNotFoundError:
+        target = {}
+    before = json.dumps(target, sort_keys=True)
+    merge(target, base)
+    if json.dumps(target, sort_keys=True) == before:
+        print("settings.json already up to date")
+        return
+    try:
+        shutil.copy2(target_path, f"{target_path}.backup.{time.strftime('%Y%m%d%H%M%S')}")
+    except FileNotFoundError:
+        pass
+    with open(target_path, "w") as f:
+        json.dump(target, f, indent=2)
+        f.write("\n")
+    print(f"settings.json updated (backup written next to it)")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1], sys.argv[2])

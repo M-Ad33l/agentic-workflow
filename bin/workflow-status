@@ -1,0 +1,113 @@
+#!/usr/bin/env python3
+"""Show the Backlog.md board for one repo, or a summary across all repos.
+
+  workflow-status [path]        board for the repo containing path (default: cwd)
+  workflow-status --all         every git repo under $WORKFLOW_ROOTS (default ~/Projects)
+"""
+import argparse
+import os
+import sys
+
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.realpath(__file__)), "..", "lib"))
+import board  # noqa: E402
+
+SKIP_DIRS = {"node_modules", "vendor", "venv", ".venv", "dist", "build", "__pycache__"}
+
+
+def find_repos(roots, max_depth=3):
+    found = []
+    for r in roots:
+        r = os.path.realpath(os.path.expanduser(r))
+        base = r.rstrip(os.sep).count(os.sep)
+        for dirpath, dirnames, _ in os.walk(r):
+            if os.path.exists(os.path.join(dirpath, ".git")):
+                found.append(dirpath)
+                dirnames[:] = []
+                continue
+            if dirpath.count(os.sep) - base >= max_depth:
+                dirnames[:] = []
+                continue
+            dirnames[:] = sorted(d for d in dirnames if not d.startswith(".") and d not in SKIP_DIRS)
+    return found
+
+
+def one(path):
+    root = board.repo_root(path)
+    if not root:
+        print(f"{path} is not inside a git repo.")
+        return 1
+    bl = board.find_backlog(root)
+    if not bl:
+        print(f"{os.path.basename(root)} is not set up (no Backlog.md board). Run /bootstrap-project.")
+        return 0
+    b, g = board.board(bl), board.git_state(root)
+    print(f"# {os.path.basename(root)} — branch {g['branch']}, {g['dirty']} uncommitted paths\n")
+    print(f"## In progress ({len(b['active'])})")
+    for t in b["active"]:
+        print(f"- {board.fmt_task(t)} ({t.get('status')})")
+    print(f"\n## {b['todo_status']} ({len(b['todo'])}, by priority)")
+    for t in b["todo"][:25]:
+        print(f"- {board.fmt_task(t)}")
+    if len(b["todo"]) > 25:
+        print(f"- … {len(b['todo']) - 25} more (backlog task list --plain)")
+    print(f"\n## {b['done_status']} ({len(b['done'])}, most recent first)")
+    for t in b["done"][:8]:
+        print(f"- {board.fmt_task(t)} ({(t.get('updated_date') or t.get('created_date') or '')[:10]})")
+    if g["log"]:
+        print("\n## Recent commits")
+        for line in g["log"]:
+            print(f"- {line}")
+    return 0
+
+
+def all_repos():
+    roots = os.environ.get("WORKFLOW_ROOTS", "~/Projects").split(":")
+    rows, active, not_set_up = [], [], []
+    for root in find_repos(roots):
+        if board.is_ignored(root):
+            continue
+        rel = os.path.relpath(root, os.path.expanduser("~/Projects")) if root.startswith(
+            os.path.realpath(os.path.expanduser("~/Projects"))) else root
+        g = board.git_state(root)
+        bl = board.find_backlog(root)
+        if not bl:
+            not_set_up.append((rel, g))
+            continue
+        b = board.board(bl)
+        rows.append((rel, b, g))
+        active += [(rel, t) for t in b["active"]]
+
+    print("| Repo | In progress | To do | Done | Uncommitted | Last commit |")
+    print("|---|---|---|---|---|---|")
+    for rel, b, g in rows:
+        print(f"| {rel} | {len(b['active'])} | {len(b['todo'])} | {len(b['done'])} | {g['dirty']} | {g['last_commit']} |")
+    if not rows:
+        print("| (no repos set up yet) | | | | | |")
+
+    print("\n## In progress everywhere")
+    for rel, t in active or []:
+        print(f"- {rel}: {board.fmt_task(t)}")
+    if not active:
+        print("- nothing in progress")
+
+    print("\n## Top of each To Do list")
+    for rel, b, _ in rows:
+        for t in b["todo"][:3]:
+            print(f"- {rel}: {board.fmt_task(t)}")
+
+    print(f"\n## Not set up yet ({len(not_set_up)})")
+    for rel, g in not_set_up:
+        print(f"- {rel} (last commit {g['last_commit'] or 'none'}, {g['dirty']} uncommitted)")
+    return 0
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
+    ap.add_argument("--all", action="store_true", help="summarise every repo under $WORKFLOW_ROOTS")
+    ap.add_argument("path", nargs="?", default=os.getcwd())
+    args = ap.parse_args()
+    return all_repos() if args.all else one(args.path)
+
+
+if __name__ == "__main__":
+    sys.exit(main())
