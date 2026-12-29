@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 820" role="img" aria-label="Seven layers of validation from permission rules to human merge"><title>Seven layers of validation</title><defs><marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7A8499"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B42318"/></marker><marker id="o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803D"/></marker></defs><rect x="1" y="1" width="1278" height="818" rx="22" fill="#FAFAF7" stroke="#E3E6EC"/><text x="56" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#1C2333" text-anchor="start">Seven layers of validation</text>
+<text x="56" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="400" fill="#5B6478" text-anchor="start">Each layer catches what the one before it cannot see.</text>
+<rect x="56" y="138" width="1168" height="68" rx="14" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<circle cx="92" cy="172" r="17" fill="#B45309"/>
+<text x="92" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">1</text>
+<text x="124" y="168" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#B45309" text-anchor="start">Permission rules</text>
+<text x="124" y="192" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">Secret files cannot be read. Deploys and force pushes ask first.</text>
+<text x="1204" y="168" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">settings.base.json</text>
+<rect x="78" y="222" width="1124" height="68" rx="14" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<circle cx="114" cy="256" r="17" fill="#B45309"/>
+<text x="114" y="262" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">2</text>
+<text x="146" y="252" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#B45309" text-anchor="start">Command and file guard</text>
+<text x="146" y="276" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">Stops secrets in commands and files. Asks before dropping data or skipping hooks.</text>
+<text x="1182" y="252" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">brain_hook.py</text>
+<rect x="100" y="306" width="1080" height="68" rx="14" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<circle cx="136" cy="340" r="17" fill="#B45309"/>
+<text x="136" y="346" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">3</text>
+<text x="168" y="336" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#B45309" text-anchor="start">Ticket gate</text>
+<text x="168" y="360" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">No edits without a started ticket. No PR merge without evidence.</text>
+<text x="1160" y="336" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">task_gate.py</text>
+<rect x="122" y="390" width="1036" height="68" rx="14" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<circle cx="158" cy="424" r="17" fill="#B45309"/>
+<text x="158" y="430" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">4</text>
+<text x="190" y="420" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#B45309" text-anchor="start">Tests and CI</text>
+<text x="190" y="444" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">Tests, types, lint, secret scan and dependency review.</text>
+<text x="1138" y="420" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">quality-gates.yml</text>
+<rect x="144" y="474" width="992" height="68" rx="14" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<circle cx="180" cy="508" r="17" fill="#4338CA"/>
+<text x="180" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">5</text>
+<text x="212" y="504" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#4338CA" text-anchor="start">Verifier agent</text>
+<text x="212" y="528" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">Uses the feature from its card alone, and reports pass, fail or not tested.</text>
+<text x="1116" y="504" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">agents/verifier.md</text>
+<rect x="166" y="558" width="948" height="68" rx="14" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<circle cx="202" cy="592" r="17" fill="#4338CA"/>
+<text x="202" y="598" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">6</text>
+<text x="234" y="588" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#4338CA" text-anchor="start">Review agents</text>
+<text x="234" y="612" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">Fresh context, no edit tools, and a failing example for every finding.</text>
+<text x="1094" y="588" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">agents/*-reviewer.md</text>
+<rect x="188" y="642" width="904" height="68" rx="14" fill="#E3F4F1" stroke="#0F766E" stroke-width="1.6"/>
+<circle cx="224" cy="676" r="17" fill="#0F766E"/>
+<text x="224" y="682" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="700" fill="#fff" text-anchor="middle">7</text>
+<text x="256" y="672" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="19.5" font-weight="650" fill="#0F766E" text-anchor="start">Me</text>
+<text x="256" y="696" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.3" font-weight="400" fill="#1C2333" text-anchor="start">I read the diff and the evidence, and I decide.</text>
+<text x="1072" y="672" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" font-weight="500" fill="#5B6478" text-anchor="end">the merge button</text>
+<text x="56" y="756" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#1C2333" text-anchor="start">And the notes are checked too:</text>
+<text x="312" y="756" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15.6" font-weight="400" fill="#1C2333" text-anchor="start">vault-lint.py reports stale notes, broken links, missing cards, misplaced files and anything that looks like a secret.</text>
+<rect x="56" y="778" width="18" height="18" rx="5" fill="#E3F4F1" stroke="#0F766E" stroke-width="1.6"/>
+<text x="83" y="793" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#5B6478" text-anchor="start">Me</text>
+<rect x="133.4" y="778" width="18" height="18" rx="5" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="160.4" y="793" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#5B6478" text-anchor="start">Agent</text>
+<rect x="235.4" y="778" width="18" height="18" rx="5" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="262.4" y="793" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#5B6478" text-anchor="start">Automatic check</text></svg>

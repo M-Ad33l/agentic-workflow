@@ -1,3 +1,5 @@
 __pycache__/
 *.pyc
 .DS_Store
+vault/_System/_state/
+vault/.obsidian/

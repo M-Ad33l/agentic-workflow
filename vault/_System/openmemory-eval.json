@@ -1,0 +1,35 @@
+{
+ "about": "Sample questions. 'expect' lists parts of source-note paths; a question passes when a result comes from a matching note. Replace them with questions you really ask.",
+ "questions": [
+  {
+   "kind": "broad",
+   "q": "How should a database change be done safely?",
+   "expect": [
+    "_Standards/Workflows/DB-Change.md",
+    "_Standards/Database.md"
+   ]
+  },
+  {
+   "kind": "broad",
+   "q": "Which projects am I working on?",
+   "expect": [
+    "Projects/_Index.md",
+    "OpenMemory-Seed.md"
+   ]
+  },
+  {
+   "kind": "specific",
+   "q": "How do I test the CSV export?",
+   "expect": [
+    "Features/csv-export.md"
+   ]
+  },
+  {
+   "kind": "app-like",
+   "q": "example app latest change",
+   "expect": [
+    "example/Log.md"
+   ]
+  }
+ ]
+}

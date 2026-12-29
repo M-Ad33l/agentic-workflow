@@ -35,7 +35,17 @@ Reviews of these fixes found four more important problems and seven minor ones. 
 
 **Lesson.** Try a tool on a copy first, and prefer one source of truth over two that sync.
 
-## 4. A login problem looked like a job problem (still open)
+## 4. Memory search failed on questions nobody typed
+
+**What happened.** Memory search did well on my test questions, then missed a real one in Claude Desktop.
+
+**Cause.** The app didn't send my question. It sent its own short version, and I had only tested full sentences.
+
+**Fix.** I tested with the kind of queries apps send, changed the tool's description so the app passes the question as asked, and kept two sets of queries back to check I wasn't fooling myself. [The numbers.](vault-and-memory.md#making-the-search-good)
+
+**Lesson.** Test what the agent really sends, not what you think it sends.
+
+## 5. A login problem looked like a job problem (still open)
 
 **What happened.** I have a job that starts agents every hour without me. The agent's login expired. Each run ended in under a second with no output, the script counted that as a failed attempt, and good jobs used up all their retries.
 

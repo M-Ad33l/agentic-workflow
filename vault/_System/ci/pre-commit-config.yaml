@@ -1,0 +1,7 @@
+# TEMPLATE - copy to .pre-commit-config.yaml in a repo, then: pre-commit install
+# Check for the current gitleaks release tag before use.
+repos:
+  - repo: https://github.com/gitleaks/gitleaks
+    rev: v8.18.4
+    hooks:
+      - id: gitleaks

@@ -20,7 +20,7 @@ Read `Projects/<p>/Testing.md` (start the app, commands, seed data, test account
 10. **Test data:** deterministic factories/seeds. Never real customer data. Never production.
 11. **Secrets for tests** come from env/secret manager by name; test accounts are listed by name + where the password lives.
 12. **Coverage is a signal, not a goal.** Prefer covering behaviour and edge cases (auth denied, invalid input, empty, concurrent, large) over line %.
-13. **AI/LLM features need evals** as well as tests → [AI-Services](AI-Services.md).
+13. **AI/LLM features need evals** as well as tests → [[AI-Services]].
 
 ## Before saying "done"
 - Relevant unit + integration tests pass locally (and CI if present); lint and typecheck clean.

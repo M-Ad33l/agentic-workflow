@@ -4,7 +4,7 @@ last_verified: 2026-12-05
 ---
 # Database Standard (risk: HIGH by default)
 
-Schema and data changes are the riskiest edits an agent makes. Any AI-written migration is a **draft** until a human approves it. Procedure: [DB-Change](Workflows/DB-Change.md).
+Schema and data changes are the riskiest edits an agent makes. Any AI-written migration is a **draft** until a human approves it. Procedure: [[Workflows/DB-Change]].
 
 ## Access
 - Agents never hold production write credentials. Work on local / dev / branch databases.
@@ -27,7 +27,7 @@ Schema and data changes are the riskiest edits an agent makes. Any AI-written mi
 
 ## Queries and data-access code
 - Parameterised queries only. Never build SQL by string concatenation.
-- One data-access layer (repository/service); no queries from UI components or handlers that bypass it (`Architecture-and-API`).
+- One data-access layer (repository/service); no queries from UI components or handlers that bypass it ([[Architecture-and-API]]).
 - Avoid N+1; paginate lists (keyset for large tables); select only needed columns; check `EXPLAIN` on hot paths.
 - Multi-step writes in one transaction; external calls outside transactions; idempotency keys for retried writes.
 - Authorisation server-side on every query path; row-level security where the platform supports it (e.g. Supabase) — RLS on by default for new tables.

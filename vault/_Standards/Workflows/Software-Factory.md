@@ -18,7 +18,7 @@ Target: 3–4. Level 5 needs holdout scenario suites and service doubles most pr
 
 ## Readiness checklist (all true before level 4 for a project)
 - [ ] Test suite is trustworthy and fast; CI runs tests, lint, types, secret scan, dependency audit.
-- [ ] Feature cards and `Testing.md` are current.
+- [ ] Feature cards and `Testing.md` are current (`/vault-audit` clean).
 - [ ] Protected branch: nothing reaches the default branch without a PR and human approval.
 - [ ] Agents run sandboxed (worktree/container), with no production credentials.
 - [ ] Acceptance tests the agent must not edit are listed in `.claude/protected-paths` (holdout).
@@ -35,7 +35,7 @@ A task is **ready** when it has acceptance criteria and a plan, and the human ad
 | Verify | `verifier` subagent + CI | Evidence per criterion in the task notes | All green |
 | Review | `code-reviewer` (+ `security-reviewer` by risk) | Findings resolved; label `review` | Risk-scaled: High risk always adds a human reviewer |
 | Document | `vault-keeper` | Cards, Log, Data-Model | Lint clean |
-| Merge / release | **Human** | Merged PR, task Done | `Workflows/Release` |
+| Merge / release | **Human** | Merged PR, task Done | [[Workflows/Release]] |
 
 ## Rules of the line
 1. **Only `ready` tasks are built.** No criteria, no work. Tasks are small: one PR, reviewable in ~15 minutes.
@@ -47,7 +47,7 @@ A task is **ready** when it has acceptance criteria and a plan, and the human ad
 7. **High-risk work stays at level 2–3** (schema/data, auth, payments, secrets, infra) regardless of readiness.
 8. **Structured handoffs.** Each station writes its result where the next reads it: task criteria → task notes → PR body → `Log.md`.
 9. **Budget and concurrency caps** are set per run. Review capacity is the real bottleneck: never queue more than the human can review that day.
-10. **Every escaped defect improves the line:** new test/scenario, tighter criteria, new guard, or lower autonomy for that area ([Agent-Operations](../Agent-Operations.md) rule lifecycle).
+10. **Every escaped defect improves the line:** new test/scenario, tighter criteria, new guard, or lower autonomy for that area ([[Agent-Operations]] rule lifecycle).
 
 ## Running it
 - Interactive: `/factory-run next` in a session on the repo.

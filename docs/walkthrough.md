@@ -2,6 +2,8 @@
 
 The ticket here is made up. The commands and the refusals are what you get.
 
+![Eight steps from idea to merge](images/ticket-lifecycle.svg)
+
 ## 1. Spec first
 
 ```text

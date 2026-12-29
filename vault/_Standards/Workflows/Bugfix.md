@@ -11,6 +11,6 @@ last_verified: 2026-12-05
 5. **Fix.** Smallest change that removes the cause. No refactors or unrelated cleanups in the same change.
 6. **Verify.** New test passes; full suite passes; reproduce steps now succeed; nothing adjacent broke.
 7. **Review.** Self-review; fresh-context review if Med/High risk or the fix touches auth, data or money.
-8. **Document.** Issue note (if one exists) → fixed, with cause + fix; card "Gotchas" if it's a trap others will hit; `Log.md` line. Recurring class of bug → propose a rule or check ([Agent-Operations](../Agent-Operations.md) rule lifecycle).
+8. **Document.** Issue note (if one exists) → fixed, with cause + fix; card "Gotchas" if it's a trap others will hit; `Log.md` line. Recurring class of bug → propose a rule or check ([[Agent-Operations]] rule lifecycle).
 
 Two failed fix attempts → stop, restate what is known/unknown, pick a different hypothesis or ask.

@@ -30,22 +30,22 @@ Ambiguity → ask up to 3 pointed questions, then proceed on stated assumptions.
 Files to touch, data changes, test plan, rollout/rollback, slices. Each slice is independently testable and leaves the app working.
 
 ## 3. Build (small batches)
-Smallest diff per slice; follow existing conventions; commit per green slice ([Git-and-PR](Git-and-PR.md)). No drive-by refactors or unrelated fixes — ask before creating follow-up tasks; record a found bug in `Issues/`.
+Smallest diff per slice; follow existing conventions; commit per green slice ([[Git-and-PR]]). No drive-by refactors or unrelated fixes — ask before creating follow-up tasks; record a found bug in `Issues/`.
 
 ## 4. Verify (evidence, not belief)
-Run tests and the feature itself per [Testing](Testing.md) and the feature card. Report commands + results. Could not run something → say so plainly.
+Run tests and the feature itself per [[Testing]] and the feature card. Report commands + results. Could not run something → say so plainly.
 
 ## 5. Review
-Self-review the full diff, then a **fresh-context** review ([Code-Review](Code-Review.md)) for Med/High. Security pass for anything touching input, auth, data, deps.
+Self-review the full diff, then a **fresh-context** review ([[Code-Review]]) for Med/High. Security pass for anything touching input, auth, data, deps.
 
 ## 6. Document — Definition of Done
-Apply the trigger table in [Knowledge-Maintenance](Knowledge-Maintenance.md). Not done until affected vault notes are updated, or you state why none are.
+Apply the trigger table in [[Knowledge-Maintenance]]. Not done until affected vault notes are updated, or you state why none are.
 
 ## 7. Release
-CI green; migrations per [Database](Database.md); rollback known (`Workflows/Release`). Never push, merge, deploy or force-push without explicit instruction.
+CI green; migrations per [[Database]]; rollback known ([[Workflows/Release]]). Never push, merge, deploy or force-push without explicit instruction.
 
 ## 8. Operate + learn
-Bugs → `Issues/`. Incidents → `Workflows/Incident`. Repeated agent mistake → add one rule in the most specific place; second repeat → enforce it with a hook/CI check ([Agent-Operations](Agent-Operations.md)).
+Bugs → `Issues/`. Incidents → [[Workflows/Incident]]. Repeated agent mistake → add one rule in the most specific place; second repeat → enforce it with a hook/CI check ([[Agent-Operations]]).
 
 ## Definition of Done (adds to the task's own Definition of Done)
 - [ ] Acceptance criteria met, with evidence (commands + results)

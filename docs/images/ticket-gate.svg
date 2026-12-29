@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 790" role="img" aria-label="Decision flow of the ticket gate with the question it asks and the refusal it prints"><title>The ticket gate</title><defs><marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7A8499"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B42318"/></marker><marker id="o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803D"/></marker></defs><rect x="1" y="1" width="1278" height="788" rx="22" fill="#FAFAF7" stroke="#E3E6EC"/><text x="56" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#1C2333" text-anchor="start">The ticket gate</text>
+<text x="56" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="400" fill="#5B6478" text-anchor="start">task_gate.py runs before every edit, commit, push and pull request. A refusal says how to fix it.</text>
+<rect x="56" y="140" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="172" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Is this branch tied to a ticket?</text>
+<path d="M496 165 L572 165" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="157" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="140" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="171" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">Cannot edit files: branch quick-fix has no ticket.</text>
+<path d="M120 190 L120 204" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
+<rect x="56" y="206" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="238" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Has the ticket been started?</text>
+<path d="M496 231 L572 231" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="223" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="206" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="237" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">TASK-42 is still &quot;To Do&quot;. Start it once it is fully written.</text>
+<path d="M120 256 L120 270" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
+<rect x="56" y="272" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="304" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Does it have acceptance criteria?</text>
+<path d="M496 297 L572 297" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="289" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="272" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="303" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">TASK-42 has no acceptance criteria. Add them.</text>
+<path d="M120 322 L120 336" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
+<rect x="56" y="338" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="370" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Does it have a plan and a risk level?</text>
+<path d="M496 363 L572 363" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="355" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="338" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="369" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">TASK-42 has no plan. Add it.</text>
+<path d="M120 388 L120 424" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
+<text x="134" y="412" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#15803D" text-anchor="start">yes</text>
+<rect x="56" y="428" width="440" height="50" rx="12" fill="#E6F5EA" stroke="#15803D" stroke-width="1.6"/>
+<text x="76" y="460" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="650" fill="#15803D" text-anchor="start">Work on the ticket</text>
+<text x="596" y="460" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#5B6478" text-anchor="start">Reading, and editing ticket files, is always allowed.</text>
+<text x="56" y="520" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#5B6478" text-anchor="start">Only when merging a pull request</text>
+<rect x="56" y="536" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="568" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Is every criterion ticked?</text>
+<path d="M496 561 L572 561" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="553" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="536" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="567" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">TASK-42 has 2 unticked acceptance criteria.</text>
+<path d="M120 586 L120 600" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
+<rect x="56" y="602" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="634" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Did the tests run on this exact code?</text>
+<path d="M496 627 L572 627" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="619" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="602" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="633" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">Code changed after TASK-42&#x27;s tests ran at 3f2a91c.</text>
+<path d="M120 652 L120 666" fill="none" stroke="#15803D" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#o)"/>
+<rect x="56" y="668" width="440" height="50" rx="12" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="76" y="700" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="600" fill="#B45309" text-anchor="start">Did someone else review it?</text>
+<path d="M496 693 L572 693" fill="none" stroke="#B42318" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="530" y="685" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="500" fill="#B42318" text-anchor="middle">no</text>
+<rect x="576" y="668" width="648" height="50" rx="12" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="596" y="699" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">TASK-42 is high risk and records no separate review.</text>
+<text x="56" y="764" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#5B6478" text-anchor="start">It checks that evidence is written down, not that it is true. The reviewer and I do that part.</text></svg>

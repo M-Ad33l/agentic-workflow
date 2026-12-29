@@ -1,0 +1,39 @@
+# TEMPLATE (GitHub Actions) - copy to .github/workflows/quality-gates.yml in a repo and fill in the commands.
+# Not run or validated: check action versions (pin to commit SHAs) before use.
+name: quality-gates
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4          # pin to a commit SHA
+      # --- set up your toolchain here (node / python / etc.) ---
+      - name: Install (locked)
+        run: echo "replace with: npm ci | pnpm install --frozen-lockfile | uv sync --frozen"
+      - name: Lint + types
+        run: echo "replace with your lint and typecheck commands"
+      - name: Tests
+        run: echo "replace with your test command"
+  secrets:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - uses: gitleaks/gitleaks-action@v2   # pin to a commit SHA
+  dependencies:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/dependency-review-action@v4   # pin to a commit SHA
+  # Postgres projects: lint migrations for unsafe operations (uncomment and set the path)
+  # migrations:
+  #   runs-on: ubuntu-latest
+  #   steps:
+  #     - uses: actions/checkout@v4
+  #     - run: npx --yes squawk-cli "migrations/**/*.sql"

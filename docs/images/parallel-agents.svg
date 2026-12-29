@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 640" role="img" aria-label="Four parallel worktrees feeding a single review queue"><title>Several agents, no collisions</title><defs><marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7A8499"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B42318"/></marker><marker id="o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803D"/></marker></defs><rect x="1" y="1" width="1278" height="638" rx="22" fill="#FAFAF7" stroke="#E3E6EC"/><text x="56" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#1C2333" text-anchor="start">Several agents, no collisions</text>
+<text x="56" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="400" fill="#5B6478" text-anchor="start">One ticket, one branch, one worktree, one agent. My review time sets the limit.</text>
+<rect x="56" y="270" width="200" height="130" rx="14" fill="#EDF1F6" stroke="#475569" stroke-width="1.6"/>
+<text x="76" y="317.04" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="22" font-weight="650" fill="#475569" text-anchor="start">Board</text>
+<text x="76" y="344.04" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">tickets with</text>
+<text x="76" y="367.04" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">no shared files</text>
+<rect x="330" y="140" width="620" height="84" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="350" y="167" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#5B6478" text-anchor="start">task-42  export</text>
+<rect x="350" y="179" width="230" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="465.0" y="202" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">build</text>
+<rect x="590" y="179" width="110" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="645.0" y="202" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">verify</text>
+<rect x="710" y="179" width="110" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="765.0" y="202" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">review</text>
+<path d="M256 335 L293 335 L293 182 L326 182" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M950 182 L986 182 L986 335 L1020 335" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="330" y="244" width="620" height="84" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="350" y="271" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#5B6478" text-anchor="start">task-43  invoices</text>
+<rect x="350" y="283" width="310" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="505.0" y="306" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">build</text>
+<rect x="670" y="283" width="110" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="725.0" y="306" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">verify</text>
+<path d="M256 335 L293 335 L293 286 L326 286" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M950 286 L986 286 L986 335 L1020 335" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="330" y="348" width="620" height="84" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="350" y="375" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#5B6478" text-anchor="start">task-44  login</text>
+<rect x="350" y="387" width="170" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="435.0" y="410" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">build</text>
+<rect x="530" y="387" width="270" height="34" rx="8" fill="#FDECEA" stroke="#B42318" stroke-width="1.6"/>
+<text x="665.0" y="410" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#B42318" text-anchor="middle">blocked: needs a decision</text>
+<path d="M256 335 L293 335 L293 390 L326 390" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M950 390 L986 390 L986 335 L1020 335" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="330" y="452" width="620" height="84" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="350" y="479" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="16" font-weight="600" fill="#5B6478" text-anchor="start">task-45  search</text>
+<rect x="350" y="491" width="150" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="425.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">build</text>
+<rect x="510" y="491" width="110" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="565.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">verify</text>
+<rect x="630" y="491" width="110" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="685.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">review</text>
+<rect x="750" y="491" width="70" height="34" rx="8" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="785.0" y="514" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#4338CA" text-anchor="middle">fix</text>
+<path d="M256 335 L293 335 L293 494 L326 494" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<path d="M950 494 L986 494 L986 335 L1020 335" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="1024" y="250" width="200" height="170" rx="14" fill="#E3F4F1" stroke="#0F766E" stroke-width="1.6"/>
+<text x="1044" y="306.18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="650" fill="#0F766E" text-anchor="start">Me</text>
+<text x="1044" y="333.18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">unblock,</text>
+<text x="1044" y="356.18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">read the diff,</text>
+<text x="1044" y="379.18" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">merge</text>
+<text x="56" y="590" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#1C2333" text-anchor="start">On my main product repo, 29 December 2026:</text>
+<text x="452" y="590" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1C2333" text-anchor="start">about 30 worktrees   ·   112 tickets   ·   65 with a recorded review   ·   116 merged pull requests</text></svg>

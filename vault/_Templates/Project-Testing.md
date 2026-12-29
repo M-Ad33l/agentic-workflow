@@ -30,4 +30,4 @@ last_verified: YYYY-MM-DD
 - Required checks: <…>
 
 ## Known flaky / gotchas
-- <…> → `Issues/…`
+- <…> → [[Issues/…]]

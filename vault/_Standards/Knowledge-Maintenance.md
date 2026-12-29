@@ -21,7 +21,7 @@ Split of duties: **task state** (what is built, in progress, planned; plans; han
 | A choice or lesson worth finding from outside the repo (cross-repo, infra, product) | `Decisions/<project>-<YYYY-MM-DD>-<topic>.md` |
 | Bug found, not fixed now | `Issues/<project>-<slug>.md` |
 | Repeatable operational procedure | `Runbooks/<slug>.md` |
-| Project added/renamed, stable preference changed | `Projects/_Index.md` |
+| Project added/renamed, stable preference changed | `Projects/_Index.md`, `_System/OpenMemory-Seed.md`; the OpenMemory sync picks it up ([[Memory-Architecture]]) |
 | AI feature: model, prompt version, eval result changed | Feature card "AI" section |
 | **Any finished task that changed behaviour or knowledge** | One line appended to `Log.md`: `YYYY-MM-DD · TASK-id · <what changed> · <notes touched>` |
 
@@ -42,8 +42,8 @@ Split of duties: **task state** (what is built, in progress, planned; plans; han
 Delegate to the `vault-keeper` subagent with: project, what changed, files touched, commands verified. It edits the notes in its own context and returns the list.
 
 ## End-of-task statement
-"Vault: updated `<paths>`" or "Vault: no update needed because …".
+"Vault: updated `<paths>`" or "Vault: no update needed because …". OpenMemory is refreshed from the notes automatically by a background job (`_System/tools/openmemory-sync.py`); nothing is copied into it by hand.
 
 ## Hygiene
-- Weekly or on request: reconcile stale cards against the code.
+- Weekly or on request: `/vault-audit` (runs `vault-lint.py`, then reconciles stale cards against code).
 - Lint checks: stale `last_verified`, broken links, oversized notes, root strays, index ↔ card mismatches, projects without knowledge notes, secret-looking strings.

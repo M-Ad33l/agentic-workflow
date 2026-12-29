@@ -4,7 +4,7 @@ last_verified: 2026-12-05
 ---
 # AI Services Standard (building LLM / agent / RAG features)
 
-For product code that calls a model. Procedure: [AI-Feature](Workflows/AI-Feature.md). Pair with [Security-and-Permissions](Security-and-Permissions.md), [Testing](Testing.md), `Reliability-and-Observability`.
+For product code that calls a model. Procedure: [[Workflows/AI-Feature]]. Pair with [[Security-and-Permissions]], [[Testing]], [[Reliability-and-Observability]].
 
 ## Threat checklist (OWASP)
 **LLM Top 10 (2025):** prompt injection · sensitive information disclosure · supply chain · data/model poisoning · improper output handling · excessive agency · system prompt leakage · vector/embedding weaknesses · misinformation · unbounded consumption.

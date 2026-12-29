@@ -1,5 +1,5 @@
 # Features: example (made-up)
 
-| Feature | Status | Card |
+| Feature | Status | What it does |
 |---|---|---|
-| CSV export | active | [csv-export](csv-export.md) |
+| [[csv-export]] | active | Download the current table as CSV |

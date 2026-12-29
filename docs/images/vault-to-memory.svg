@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 800" role="img" aria-label="Pipeline from Obsidian notes through a sync job and local embeddings into OpenMemory and chat apps, with safety limits and measured results"><title>From a note to an answer</title><defs><marker id="g" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7A8499"/></marker><marker id="b" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#B42318"/></marker><marker id="o" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#15803D"/></marker></defs><rect x="1" y="1" width="1278" height="798" rx="22" fill="#FAFAF7" stroke="#E3E6EC"/><text x="56" y="66" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="32" font-weight="700" fill="#1C2333" text-anchor="start">From a note to an answer</text>
+<text x="56" y="98" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18.5" font-weight="400" fill="#5B6478" text-anchor="start">The Obsidian vault is the source of truth. OpenMemory is an index that can be rebuilt from it at any time.</text>
+<rect x="56" y="146" width="208" height="124" rx="14" fill="#EDF1F6" stroke="#475569" stroke-width="1.6"/>
+<text x="76" y="189.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="650" fill="#475569" text-anchor="start">Obsidian note</text>
+<text x="76" y="216.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">a person or an agent</text>
+<text x="76" y="238.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">saves a file</text>
+<path d="M264 208 L292 208" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="296" y="146" width="208" height="124" rx="14" fill="#FDF1DF" stroke="#B45309" stroke-width="1.6"/>
+<text x="316" y="189.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="650" fill="#B45309" text-anchor="start">Sync job</text>
+<text x="316" y="216.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">every 2 minutes, once</text>
+<text x="316" y="238.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">notes are quiet 30 s</text>
+<path d="M504 208 L532 208" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="536" y="146" width="208" height="124" rx="14" fill="#EDF1F6" stroke="#475569" stroke-width="1.6"/>
+<text x="556" y="189.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="650" fill="#475569" text-anchor="start">Short gist</text>
+<text x="556" y="216.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">up to 900 characters,</text>
+<text x="556" y="238.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">ends with its source</text>
+<path d="M744 208 L772 208" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="776" y="146" width="208" height="124" rx="14" fill="#EDF1F6" stroke="#475569" stroke-width="1.6"/>
+<text x="796" y="189.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="650" fill="#475569" text-anchor="start">Local vectors</text>
+<text x="796" y="216.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">embeddinggemma on</text>
+<text x="796" y="238.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">Ollama, into Qdrant</text>
+<path d="M984 208 L1012 208" fill="none" stroke="#7A8499" stroke-width="2.4" stroke-linejoin="round" marker-end="url(#g)"/>
+<rect x="1016" y="146" width="208" height="124" rx="14" fill="#ECEBFD" stroke="#4338CA" stroke-width="1.6"/>
+<text x="1036" y="189.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="650" fill="#4338CA" text-anchor="start">Chat app</text>
+<text x="1036" y="216.4" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">asks through MCP, gets</text>
+<text x="1036" y="238.9" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">10 ranked results</text>
+<text x="56" y="328" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="650" fill="#1C2333" text-anchor="start">What keeps it safe</text>
+<rect x="56" y="350" width="790" height="44" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="76" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#B45309" text-anchor="start">Secrets stay out</text>
+<text x="290" y="378" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">A note that looks like it holds a key is skipped whole.</text>
+<rect x="56" y="404" width="790" height="44" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="76" y="432" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#B45309" text-anchor="start">No surprise wipe</text>
+<text x="290" y="432" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">It refuses to delete more than a fifth of the memories in one run.</text>
+<rect x="56" y="458" width="790" height="44" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="76" y="486" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#B45309" text-anchor="start">Notes are never touched</text>
+<text x="290" y="486" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">It only reads notes and only changes memories it wrote itself.</text>
+<rect x="56" y="512" width="790" height="44" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="76" y="540" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="650" fill="#B45309" text-anchor="start">Everything is local</text>
+<text x="290" y="540" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#1C2333" text-anchor="start">All services listen on this machine only. No cloud key.</text>
+<rect x="878" y="350" width="346" height="206" rx="14" fill="#fff" stroke="#C9CFDB" stroke-width="1.6"/>
+<text x="902" y="384" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="18" font-weight="650" fill="#1C2333" text-anchor="start">Search order, on purpose</text>
+<text x="902" y="418" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">•  A long note cannot fill the list</text>
+<text x="902" y="450" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">•  “What changed?” lifts the logs</text>
+<text x="902" y="482" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">•  “Give me an overview” lifts the</text>
+<text x="915" y="508" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="400" fill="#1C2333" text-anchor="start">index notes</text>
+<text x="56" y="618" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="21" font-weight="650" fill="#1C2333" text-anchor="start">Measured, not guessed: 451 questions, 5 December 2026</text>
+<text x="56" y="669" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1C2333" text-anchor="start">Questions as a person asks them</text>
+<rect x="400" y="644" width="560" height="38" rx="8" fill="#EDF1F6" stroke="none" stroke-width="0"/>
+<rect x="400" y="644" width="560.0" height="38" rx="8" fill="#B9B4F5" stroke="none" stroke-width="0"/>
+<rect x="400" y="644" width="511.06796116504853" height="38" rx="8" fill="#4338CA" stroke="none" stroke-width="0"/>
+<text x="414" y="669" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="start">first: 94 of 103</text>
+<text x="980" y="669" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="500" fill="#1C2333" text-anchor="start">in the top three: 103 of 103</text>
+<text x="56" y="727" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="17" font-weight="400" fill="#1C2333" text-anchor="start">Cut to keywords, as chat apps do</text>
+<rect x="400" y="702" width="560" height="38" rx="8" fill="#EDF1F6" stroke="none" stroke-width="0"/>
+<rect x="400" y="702" width="548.4023668639053" height="38" rx="8" fill="#B9B4F5" stroke="none" stroke-width="0"/>
+<rect x="400" y="702" width="465.5621301775148" height="38" rx="8" fill="#4338CA" stroke="none" stroke-width="0"/>
+<text x="414" y="727" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="600" fill="#fff" text-anchor="start">first: 281 of 338</text>
+<text x="980" y="727" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16.5" font-weight="500" fill="#1C2333" text-anchor="start">in the top three: 331 of 338</text>
+<text x="56" y="776" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="16" font-weight="400" fill="#5B6478" text-anchor="start">“First” means the right note was the first result. The other 10 questions all found it in the top three.</text></svg>

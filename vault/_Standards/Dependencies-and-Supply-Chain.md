@@ -22,7 +22,7 @@ Models invent plausible package names; attackers register them ("slopsquatting")
 - Automated update PRs (Dependabot/Renovate) with tests as the gate; batch minor updates, review majors individually.
 
 ## Upgrades
-One upgrade per PR where possible. Read the changelog for breaking changes; run the full test suite; note risky upgrades in `Log.md`. See `Workflows/Refactor-and-Upgrade`.
+One upgrade per PR where possible. Read the changelog for breaking changes; run the full test suite; note risky upgrades in `Log.md`. See [[Workflows/Refactor-and-Upgrade]].
 
 ## Agent tooling is supply chain too
-MCP servers, plugins, skills and hooks execute with your permissions. Same checks: source, maintenance, what it runs, pin the version, re-review on update ([Security-and-Permissions](Security-and-Permissions.md)).
+MCP servers, plugins, skills and hooks execute with your permissions. Same checks: source, maintenance, what it runs, pin the version, re-review on update ([[Security-and-Permissions]]).

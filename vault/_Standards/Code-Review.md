@@ -16,12 +16,12 @@ AI-written code reads cleanly and still hides more defects than it appears to; f
 ## Checklist
 **Correctness** — meets each acceptance criterion; edge cases (empty, null, zero, huge, duplicate, concurrent, time zones); error paths; no silent catch-and-ignore.
 **Tests** — would fail if the behaviour broke; not weakened, skipped or tautological; no test-only branches in production code.
-**Security** — authz on every new path; input validated; no injection; no secrets; no new unreviewed dependency ([Security-and-Permissions](Security-and-Permissions.md)).
-**Data** — migrations follow [Database](Database.md); queries indexed; transactions correct; no N+1.
+**Security** — authz on every new path; input validated; no injection; no secrets; no new unreviewed dependency ([[Security-and-Permissions]]).
+**Data** — migrations follow [[Database]]; queries indexed; transactions correct; no N+1.
 **AI-specific smells** — invented APIs/options/packages; duplicated logic that already exists in the codebase; over-engineering and unrequested features; stale patterns from older library versions; comments that restate code; dead code; changes outside the task's scope.
-**Operability** — timeouts, logging without PII, feature flag / rollback path (`Reliability-and-Observability`).
+**Operability** — timeouts, logging without PII, feature flag / rollback path ([[Reliability-and-Observability]]).
 **Maintainability** — follows local conventions; names say what things are; smallest change that works.
-**Docs** — vault notes updated per [Knowledge-Maintenance](Knowledge-Maintenance.md).
+**Docs** — vault notes updated per [[Knowledge-Maintenance]].
 
 ## Reporting findings
 Each finding: file:line, what is wrong, a concrete failure scenario, suggested fix. Rank: **blocker** (wrong, insecure, data loss) · **should-fix** · **nit**. No findings → say what was checked.

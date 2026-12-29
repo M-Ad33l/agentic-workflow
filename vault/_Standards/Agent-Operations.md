@@ -18,7 +18,7 @@ Higher autonomy requires stronger containment, not more trust. High-risk actions
 - Give the agent a way to check its own work (tests, a command, a screenshot) — the largest single quality lever.
 - Two failed attempts at the same fix → stop, restate the problem, try a different approach or ask. Don't loop.
 - Blocked by a permission, missing access or failing guard → report it; never work around a guard.
-- Context filling up or drifting → `/handoff`, then fresh session ([Context-Budget](Context-Budget.md)).
+- Context filling up or drifting → `/handoff`, then fresh session ([[Context-Budget]]).
 
 ## Subagents (separate context windows)
 | Agent | Use |
@@ -40,7 +40,7 @@ One git worktree per concurrent session; never two agents on the same files; mer
 Record rule changes in the relevant `Log.md` (project) or `_Standards/Changelog.md` (global).
 
 ## Measuring (lightweight)
-Per project, glance monthly at: reverts/hotfixes after agent changes, CI first-pass rate, PR size, stale feature cards, repeated corrections you had to give. Trend worsening → tighten gates or shrink batches.
+Per project, glance monthly at: reverts/hotfixes after agent changes, CI first-pass rate, PR size, stale feature cards from `/vault-audit`, repeated corrections you had to give. Trend worsening → tighten gates or shrink batches.
 
 ## Cross-tool
 Rules that any coding agent should follow go in the repo's `AGENTS.md`; `CLAUDE.md` imports it. The vault stays the single source for project knowledge regardless of tool.

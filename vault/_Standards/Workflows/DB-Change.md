@@ -4,7 +4,7 @@ last_verified: 2026-12-05
 ---
 # Workflow: DB Change (always High risk)
 
-Rules: [Database](../Database.md). Nothing here runs against a non-local database without explicit human OK.
+Rules: [[Database]]. Nothing here runs against a non-local database without explicit human OK.
 
 1. **Orient.** `Data-Model.md` (tables, open contract steps), the schema source of truth, how migrations are created in this project (`Testing.md`).
 2. **Design.** Describe the change; classify: *additive* (new table/nullable column/index) or *breaking* (rename, drop, type change, NOT NULL on existing data, constraint on existing data).

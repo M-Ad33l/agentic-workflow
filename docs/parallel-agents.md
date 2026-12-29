@@ -2,6 +2,8 @@
 
 Starting five agents is easy. Reviewing five agents is the job.
 
+![Four agents in separate worktrees feeding one review queue](images/parallel-agents.svg)
+
 ## Rules I keep
 
 - **One ticket, one branch, one worktree, one agent.** No two agents share a folder.

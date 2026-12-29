@@ -26,7 +26,7 @@ human_locked: false
 ## Depends on
 - Services / APIs: <…>
 - Env vars (names only): <…>
-- Tables: <…> (see `Data-Model`)
+- Tables: <…> (see [[Data-Model]])
 
 ## How we know it's broken
 <log event / metric / alert / error-tracker tag>
