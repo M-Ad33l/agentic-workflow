@@ -1,0 +1,28 @@
+#!/usr/bin/env bash
+# Starts mcp-obsidian (talks to Obsidian's Local REST API plugin) for Claude Code.
+# Obsidian must be running with your vault open; when it isn't, read the vault's
+# Markdown files directly instead.
+#
+# The API key never lives in this repo: it comes from $OBSIDIAN_API_KEY, or from
+# ~/.mcp/configs.json → "obsidian" → "environments" (chmod 600), like Bitbucket's.
+set -euo pipefail
+VERSION=0.2.3
+CONF="$HOME/.mcp/configs.json"
+
+if [ -z "${OBSIDIAN_API_KEY:-}" ] && [ -f "$CONF" ]; then
+  eval "$(python3 - "$CONF" <<'PY'
+import json, shlex, sys
+env = (json.load(open(sys.argv[1])).get("obsidian") or {}).get("environments") or {}
+for k, v in env.items():
+    if k.startswith("OBSIDIAN_"):
+        print(f"export {k}={shlex.quote(str(v))}")
+PY
+)"
+fi
+if [ -z "${OBSIDIAN_API_KEY:-}" ]; then
+  echo "mcp-obsidian: no API key. Add obsidian.environments.OBSIDIAN_API_KEY to $CONF (Obsidian → Settings → Local REST API)." >&2
+  exit 1
+fi
+export OBSIDIAN_HOST="${OBSIDIAN_HOST:-127.0.0.1}" OBSIDIAN_PORT="${OBSIDIAN_PORT:-27124}"
+UVX=$(command -v uvx || echo "$HOME/.local/bin/uvx")
+exec "$UVX" "mcp-obsidian@$VERSION"

@@ -3,7 +3,7 @@
 # It never replaces a real file or folder of yours: it says what it skipped.
 #
 #   ./install.sh              hooks, skills, agents, settings
-#   ./install.sh --rules      also link global/CLAUDE.md as your ~/.claude/CLAUDE.md
+#   ./install.sh --rules      also link my rules: ~/.claude/CLAUDE.md and ~/.claude/rules/agent-brain.md
 #
 # Read hooks/ first: hooks run with your permissions.
 set -euo pipefail
@@ -26,6 +26,10 @@ mkdir -p "$DEST/skills" "$DEST/agents"
 link "$REPO" "$DEST/workflow" || { echo "The hooks need $DEST/workflow to point here. Nothing else was changed." >&2; exit 1; }
 for s in "$REPO"/skills/*/; do s="${s%/}"; link "$s" "$DEST/skills/$(basename "$s")" || true; done
 for a in "$REPO"/agents/*.md; do link "$a" "$DEST/agents/$(basename "$a")" || true; done
-if [ "${1:-}" = "--rules" ]; then link "$REPO/global/CLAUDE.md" "$DEST/CLAUDE.md" || true; fi
+if [ "${1:-}" = "--rules" ]; then
+  mkdir -p "$DEST/rules"
+  link "$REPO/global/CLAUDE.md" "$DEST/CLAUDE.md" || true
+  link "$REPO/global/rules/agent-brain.md" "$DEST/rules/agent-brain.md" || true
+fi
 python3 "$REPO/bin/merge-settings" "$REPO/global/settings.base.json" "$DEST/settings.json"
 echo "Done. Start a new Claude Code session, then try /bootstrap-project in a repo."

@@ -53,6 +53,7 @@ The Obsidian vault holds how work is done and what is true about each project. A
 | Path | What it is |
 |---|---|
 | [global/CLAUDE.md](global/CLAUDE.md) | The working agreement every session loads |
+| [global/rules/agent-brain.md](global/rules/agent-brain.md) | The short rules on top: use the vault, never weaken a test, never work around a guard |
 | [global/settings.base.json](global/settings.base.json) | Hooks and permission rules |
 | [hooks/](hooks) | Ticket gate, command and file guard, board at session start, reminder at the end |
 | [agents/](agents) | Code reviewer, security reviewer, verifier, note keeper |
@@ -60,7 +61,11 @@ The Obsidian vault holds how work is done and what is true about each project. A
 | [vault/](vault/000-Home.md) | Obsidian vault: [standards and workflows](vault/_Standards/_Index.md), templates, [CI templates](vault/_System/ci) |
 | [vault/_System/tools/](vault/_System/tools) | Vault checker, and the OpenMemory installer, sync and search test |
 | [vault/Projects/example/](vault/Projects/example/README.md) | Made-up project showing the notes agents read and update |
+| [catalog/](catalog/connectors.md) | Which connectors a repo gets, read-only by default |
+| [templates/githooks/](templates/githooks) | The same ticket gate as plain git hooks, for work outside Claude Code |
 | [tests/](tests) | 62 tests for the two hooks that can block work |
+
+The full list, including what I left out and why: [docs/inventory.md](docs/inventory.md).
 
 ## Choices I would defend
 

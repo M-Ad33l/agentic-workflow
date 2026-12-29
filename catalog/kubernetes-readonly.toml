@@ -1,0 +1,4 @@
+# kubernetes-mcp-server configuration used by the per-project connector.
+# Read-only: list/get/describe/logs only, no apply/delete/exec.
+read_only = true
+toolsets = ["core", "config"]

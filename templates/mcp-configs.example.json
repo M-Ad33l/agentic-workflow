@@ -1,0 +1,16 @@
+{
+  "bitbucket": {
+    "environments": {
+      "ATLASSIAN_USER_EMAIL": "you@example.com",
+      "ATLASSIAN_API_TOKEN": "scoped API token from id.atlassian.com (scopes: repository, workspace; add pullrequest write only if Claude should comment on PRs)",
+      "BITBUCKET_DEFAULT_WORKSPACE": "your-workspace"
+    }
+  },
+  "obsidian": {
+    "environments": {
+      "OBSIDIAN_API_KEY": "API key from Obsidian \u2192 Settings \u2192 Local REST API",
+      "OBSIDIAN_HOST": "127.0.0.1",
+      "OBSIDIAN_PORT": "27124"
+    }
+  }
+}
